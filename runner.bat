@@ -1,0 +1,1 @@
+python -m scrapy crawl car -o cars.csv

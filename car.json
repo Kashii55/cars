@@ -1,0 +1,2147 @@
+{
+    "zip": 78015,
+    "searches": [
+        {
+            "make": "Acura",
+            "models": ["NSX"],
+            "startYear": 2017,
+            "endYear": 2022
+        },
+        {
+            "make": "Alfa Romeo",
+            "models": ["4C"],
+            "startYear": 2015,
+            "endYear": 2020
+        },
+        {
+            "make": "Alfa Romeo",
+            "models": ["4C Spider"],
+            "startYear": 2015,
+            "endYear": 2020
+        },
+        {
+            "make": "Alfa Romeo",
+            "models": ["Giulia"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Alfa Romeo",
+            "models": ["Stelvio"],
+            "startYear": 2018,
+            "endYear": 2024
+        },
+        {
+            "make": "Alfa Romeo",
+            "models": ["Tonale"],
+            "startYear": 2024,
+            "endYear": 2025
+        },
+        {
+            "make": "Aston Martin",
+            "models": ["DB11"],
+            "startYear": 2017,
+            "endYear": 2023
+        },
+        {
+            "make": "Aston Martin",
+            "models": ["DB12"],
+            "startYear": 2024,
+            "endYear": 2025
+        },
+        {
+            "make": "Aston Martin",
+            "models": ["DB9"],
+            "startYear": 2008,
+            "endYear": 2016
+        },
+        {
+            "make": "Aston Martin",
+            "models": ["DBS"],
+            "startYear": 2008,
+            "endYear": 2023
+        },
+        {
+            "make": "Aston Martin",
+            "models": ["DBX"],
+            "startYear": 2021,
+            "endYear": 2025
+        },
+        {
+            "make": "Aston Martin",
+            "models": ["Rapide"],
+            "startYear": 2010,
+            "endYear": 2019
+        },
+        {
+            "make": "Aston Martin",
+            "models": ["Rapide S"],
+            "startYear": 2014,
+            "endYear": 2017
+        },
+        {
+            "make": "Aston Martin",
+            "models": ["Vanquish"],
+            "startYear": 2014,
+            "endYear": 2025
+        },
+        {
+            "make": "Aston Martin",
+            "models": ["Vantage"],
+            "startYear": 2007,
+            "endYear": 2025
+        },
+        {
+            "make": "Aston Martin",
+            "models": ["V8 Vantage"],
+            "startYear": 2007,
+            "endYear": 2025
+        },
+        {
+            "make": "Aston Martin",
+            "models": ["V12 Vantage"],
+            "startYear": 2007,
+            "endYear": 2025
+        },        
+        {
+            "make": "Aston Martin",
+            "models": ["Virage"],
+            "startYear": 2012,
+            "endYear": 2012
+        },
+        {
+            "make": "Audi",
+            "models": ["A4"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["A5"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["A6"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["A7"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["A8"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["e-tron"],
+            "startYear": 2019,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["e-tron GT"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["e-tron S"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["Q4 e-tron"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["Q5"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["Q7"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["Q8"],
+            "startYear": 2019,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["R8"],
+            "startYear": 2008,
+            "endYear": 2024
+        },
+        {
+            "make": "Audi",
+            "models": ["RS 3"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["RS 5"],
+            "startYear": 2013,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["RS 6"],
+            "startYear": 2021,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["RS 7"],
+            "startYear": 2014,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["RS e-tron GT"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["RS Q8"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["S3"],
+            "startYear": 2015,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["S4"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["S5"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["S6"],
+            "startYear": 2013,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["S7"],
+            "startYear": 2013,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["S8"],
+            "startYear": 2013,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["SQ5"],
+            "startYear": 2014,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["SQ7"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["SQ8"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["TT"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Audi",
+            "models": ["TT RS"],
+            "startYear": 2012,
+            "endYear": 2022
+        },
+        {
+            "make": "Audi",
+            "models": ["TTS"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Bentley",
+            "models": ["Bentayga"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Bentley",
+            "models": ["Continental"],
+            "startYear": 2008,
+            "endYear": 2025
+        },
+        {
+            "make": "Bentley",
+            "models": ["Continental GT"],
+            "startYear": 2008,
+            "endYear": 2025
+        },
+        {
+            "make": "Bentley",
+            "models": ["Continental GTC"],
+            "startYear": 2008,
+            "endYear": 2025
+        },
+        {
+            "make": "Bentley",
+            "models": ["Flying Spur"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Bentley",
+            "models": ["Mulsanne"],
+            "startYear": 2012,
+            "endYear": 2020
+        },
+        {
+            "make": "BMW",
+            "models": ["535d xDrive"],
+            "startYear": 2014,
+            "endYear": 2016
+        },
+        {
+            "make": "BMW",
+            "models": ["535i"],
+            "startYear": 2012,
+            "endYear": 2016
+        },
+        {
+            "make": "BMW",
+            "models": ["535i Gran Turismo"],
+            "startYear": 2012,
+            "endYear": 2017
+        },
+        {
+            "make": "BMW",
+            "models": ["535i Gran Turismo xDrive"],
+            "startYear": 2013,
+            "endYear": 2017
+        },
+        {
+            "make": "BMW",
+            "models": ["535i xDrive"],
+            "startYear": 2012,
+            "endYear": 2017
+        },
+        {
+            "make": "BMW",
+            "models": ["540i"],
+            "startYear": 2017,
+            "endYear": 2023
+        },
+        {
+            "make": "BMW",
+            "models": ["540i xDrive"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["550i"],
+            "startYear": 2012,
+            "endYear": 2016
+        },
+        {
+            "make": "BMW",
+            "models": ["550i Gran Turismo"],
+            "startYear": 2012,
+            "endYear": 2015
+        },
+        {
+            "make": "BMW",
+            "models": ["550i Gran Turismo xDrive"],
+            "startYear": 2012,
+            "endYear": 2017
+        },
+        {
+            "make": "BMW",
+            "models": ["550i xDrive"],
+            "startYear": 2012,
+            "endYear": 2016
+        },
+        {
+            "make": "BMW",
+            "models": ["640i"],
+            "startYear": 2012,
+            "endYear": 2018
+        },
+        {
+            "make": "BMW",
+            "models": ["640i Gran Coupe"],
+            "startYear": 2013,
+            "endYear": 2019
+        },
+        {
+            "make": "BMW",
+            "models": ["640i Gran Coupe xDrive"],
+            "startYear": 2014,
+            "endYear": 2019
+        },
+        {
+            "make": "BMW",
+            "models": ["640i Gran Turismo xDrive"],
+            "startYear": 2018,
+            "endYear": 2019
+        },
+        {
+            "make": "BMW",
+            "models": ["640i xDrive"],
+            "startYear": 2014,
+            "endYear": 2018
+        },
+        {
+            "make": "BMW",
+            "models": ["650i"],
+            "startYear": 2012,
+            "endYear": 2018
+        },
+        {
+            "make": "BMW",
+            "models": ["650i Gran Coupe"],
+            "startYear": 2013,
+            "endYear": 2019
+        },
+        {
+            "make": "BMW",
+            "models": ["650i Gran Coupe xDrive"],
+            "startYear": 2013,
+            "endYear": 2018
+        },
+        {
+            "make": "BMW",
+            "models": ["650i xDrive"],
+            "startYear": 2012,
+            "endYear": 2017
+        },
+        {
+            "make": "BMW",
+            "models": ["740i"],
+            "startYear": 2013,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["740i xDrive"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["740Ld xDrive"],
+            "startYear": 2015,
+            "endYear": 2015
+        },
+        {
+            "make": "BMW",
+            "models": ["740Li"],
+            "startYear": 2012,
+            "endYear": 2015
+        },
+        {
+            "make": "BMW",
+            "models": ["745e xDrive"],
+            "startYear": 2020,
+            "endYear": 2022
+        },
+        {
+            "make": "BMW",
+            "models": ["750e xDrive"],
+            "startYear": 2024,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["750i"],
+            "startYear": 2012,
+            "endYear": 2019
+        },
+        {
+            "make": "BMW",
+            "models": ["750i xDrive"],
+            "startYear": 2012,
+            "endYear": 2022
+        },
+        {
+            "make": "BMW",
+            "models": ["750Li"],
+            "startYear": 2012,
+            "endYear": 2015
+        },
+        {
+            "make": "BMW",
+            "models": ["750Li xDrive"],
+            "startYear": 2012,
+            "endYear": 2015
+        },
+        {
+            "make": "BMW",
+            "models": ["760i xDrive"],
+            "startYear": 2023,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["760Li"],
+            "startYear": 2012,
+            "endYear": 2015
+        },
+        {
+            "make": "BMW",
+            "models": ["840i"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["840i Gran Coupe"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["840i Gran Coupe xDrive"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["840i xDrive"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["ALPINA B6 xDrive Gran Coupe"],
+            "startYear": 2015,
+            "endYear": 2019
+        },
+        {
+            "make": "BMW",
+            "models": ["Alpina B7"],
+            "startYear": 2012,
+            "endYear": 2014
+        },
+        {
+            "make": "BMW",
+            "models": ["ALPINA B7 xDrive"],
+            "startYear": 2012,
+            "endYear": 2022
+        },
+        {
+            "make": "BMW",
+            "models": ["ALPINA B8 xDrive Gran Coupe"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["ALPINA XB7"],
+            "startYear": 2021,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["i4"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["i5"],
+            "startYear": 2024,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["i7"],
+            "startYear": 2023,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["i8"],
+            "startYear": 2014,
+            "endYear": 2020
+        },
+        {
+            "make": "BMW",
+            "models": ["iX"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M2"],
+            "startYear": 2016,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M235i"],
+            "startYear": 2014,
+            "endYear": 2016
+        },
+        {
+            "make": "BMW",
+            "models": ["M235i xDrive"],
+            "startYear": 2015,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M235i xDrive Gran Coupe"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M240i"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M240i xDrive"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M3"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M3 xDrive"],
+            "startYear": 2024,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M340i"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M340i xDrive"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M4"],
+            "startYear": 2015,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M4 xDrive"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M440i"],
+            "startYear": 2021,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M440i Gran Coupe"],
+            "startYear": 2023,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M440i xDrive"],
+            "startYear": 2021,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M440i xDrive Gran Coupe"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M5"],
+            "startYear": 2013,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M550i xDrive"],
+            "startYear": 2018,
+            "endYear": 2023
+        },
+        {
+            "make": "BMW",
+            "models": ["M6"],
+            "startYear": 2012,
+            "endYear": 2018
+        },
+        {
+            "make": "BMW",
+            "models": ["M6 Gran Coupe"],
+            "startYear": 2014,
+            "endYear": 2019
+        },
+        {
+            "make": "BMW",
+            "models": ["M760i xDrive"],
+            "startYear": 2017,
+            "endYear": 2022
+        },
+        {
+            "make": "BMW",
+            "models": ["M8"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M8 Gran Coupe xDrive"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M850i Gran Coupe xDrive"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["M850i xDrive"],
+            "startYear": 2019,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["X3"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["X3 M"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["X4"],
+            "startYear": 2015,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["X4 M"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["X5"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["X5 M"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["X6"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["X6 M"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["X7"],
+            "startYear": 2019,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["XM"],
+            "startYear": 2023,
+            "endYear": 2025
+        },
+        {
+            "make": "BMW",
+            "models": ["Z4"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Cadillac",
+            "models": ["ATS"],
+            "startYear": 2013,
+            "endYear": 2019
+        },
+        {
+            "make": "Cadillac",
+            "models": ["ATS-V"],
+            "startYear": 2016,
+            "endYear": 2019
+        },
+        {
+            "make": "Cadillac",
+            "models": ["CT4"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "Cadillac",
+            "models": ["CT4-V"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Cadillac",
+            "models": ["CT5"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "Cadillac",
+            "models": ["CT5-V"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "Cadillac",
+            "models": ["CT6"],
+            "startYear": 2016,
+            "endYear": 2020
+        },
+        {
+            "make": "Cadillac",
+            "models": ["CT6-V"],
+            "startYear": 2019,
+            "endYear": 2020
+        },
+        {
+            "make": "Cadillac",
+            "models": ["CTS"],
+            "startYear": 2012,
+            "endYear": 2019
+        },
+        {
+            "make": "Cadillac",
+            "models": ["CTS-V"],
+            "startYear": 2012,
+            "endYear": 2019
+        },
+        {
+            "make": "Cadillac",
+            "models": ["ELR"],
+            "startYear": 2014,
+            "endYear": 2016
+        },
+        {
+            "make": "Cadillac",
+            "models": ["Escalade"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Cadillac",
+            "models": ["Escalade ESV"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Cadillac",
+            "models": ["LYRIQ"],
+            "startYear": 2023,
+            "endYear": 2025
+        },
+        {
+            "make": "Chevrolet",
+            "models": ["Camaro"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Chevrolet",
+            "models": ["Corvette"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Chevrolet",
+            "models": ["SS"],
+            "startYear": 2014,
+            "endYear": 2017
+        },
+        {
+            "make": "Dodge",
+            "models": ["Challenger"],
+            "startYear": 2012,
+            "endYear": 2023
+        },
+        {
+            "make": "Dodge",
+            "models": ["Charger"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Dodge",
+            "models": ["Viper"],
+            "startYear": 2015,
+            "endYear": 2017
+        },
+        {
+            "make": "Ferrari",
+            "models": ["296 GTB"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Ferrari",
+            "models": ["296 GTS"],
+            "startYear": 2023,
+            "endYear": 2025
+        },
+        {
+            "make": "Ferrari",
+            "models": ["458 Italia"],
+            "startYear": 2012,
+            "endYear": 2015
+        },
+        {
+            "make": "Ferrari",
+            "models": ["458 Speciale"],
+            "startYear": 2014,
+            "endYear": 2015
+        },
+        {
+            "make": "Ferrari",
+            "models": ["458 Spider"],
+            "startYear": 2012,
+            "endYear": 2015
+        },
+        {
+            "make": "Ferrari",
+            "models": ["488 GTB"],
+            "startYear": 2016,
+            "endYear": 2019
+        },
+        {
+            "make": "Ferrari",
+            "models": ["488 Pista"],
+            "startYear": 2019,
+            "endYear": 2020
+        },
+        {
+            "make": "Ferrari",
+            "models": ["488 Spider"],
+            "startYear": 2016,
+            "endYear": 2019
+        },
+        {
+            "make": "Ferrari",
+            "models": ["812 GTS"],
+            "startYear": 2021,
+            "endYear": 2023
+        },
+        {
+            "make": "Ferrari",
+            "models": ["812 Superfast"],
+            "startYear": 2018,
+            "endYear": 2020
+        },
+        {
+            "make": "Ferrari",
+            "models": ["California"],
+            "startYear": 2012,
+            "endYear": 2018
+        },
+        {
+            "make": "Ferrari",
+            "models": ["F12 Berlinetta"],
+            "startYear": 2013,
+            "endYear": 2017
+        },
+        {
+            "make": "Ferrari",
+            "models": ["F12berlinetta"],
+            "startYear": 2013,
+            "endYear": 2017
+        },
+        {
+            "make": "Ferrari",
+            "models": ["F12tdf"],
+            "startYear": 2016,
+            "endYear": 2017
+        },
+        {
+            "make": "Ferrari",
+            "models": ["F430"],
+            "startYear": 2006,
+            "endYear": 2009
+        },
+        {
+            "make": "Ferrari",
+            "models": ["F8"],
+            "startYear": 2020,
+            "endYear": 2023
+        },
+        {
+            "make": "Ferrari",
+            "models": ["F8 Spider"],
+            "startYear": 2020,
+            "endYear": 2023
+        },
+        {
+            "make": "Ferrari",
+            "models": ["F8 Tributo"],
+            "startYear": 2020,
+            "endYear": 2023
+        },
+        {
+            "make": "Ferrari",
+            "models": ["FF"],
+            "startYear": 2012,
+            "endYear": 2016
+        },
+        {
+            "make": "Ferrari",
+            "models": ["GTC4Lusso"],
+            "startYear": 2017,
+            "endYear": 2020
+        },
+        {
+            "make": "Ferrari",
+            "models": ["LaFerrari"],
+            "startYear": 2013,
+            "endYear": 2016
+        },
+        {
+            "make": "Ferrari",
+            "models": ["LaFerrari Aperta"],
+            "startYear": 2016,
+            "endYear": 2018
+        },
+        {
+            "make": "Ferrari",
+            "models": ["Portofino"],
+            "startYear": 2019,
+            "endYear": 2021
+        },
+        {
+            "make": "Ferrari",
+            "models": ["Portofino M"],
+            "startYear": 2022,
+            "endYear": 2023
+        },
+        {
+            "make": "Ferrari",
+            "models": ["Roma"],
+            "startYear": 2021,
+            "endYear": 2025
+        },
+        {
+            "make": "Ferrari",
+            "models": ["SF90"],
+            "startYear": 2021,
+            "endYear": 2025
+        },
+        {
+            "make": "Ferrari",
+            "models": ["SF90 Spider"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Ferrari",
+            "models": ["SF90 Stradale"],
+            "startYear": 2021,
+            "endYear": 2025
+        },
+        {
+            "make": "Fisker",
+            "models": ["Karma"],
+            "startYear": 2012,
+            "endYear": 2012
+        },
+        {
+            "make": "Fisker",
+            "models": ["Ocean"],
+            "startYear": 2023,
+            "endYear": 2023
+        },
+        {
+            "make": "Ford",
+            "models": ["GT"],
+            "startYear": 2018,
+            "endYear": 2022
+        },
+        {
+            "make": "Ford",
+            "models": ["Mustang"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Ford",
+            "models": ["Mustang MACH-E"],
+            "startYear": 2021,
+            "endYear": 2025
+        },
+        {
+            "make": "Genesis",
+            "models": ["G70"],
+            "startYear": 2019,
+            "endYear": 2025
+        },
+        {
+            "make": "Genesis",
+            "models": ["G80"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Genesis",
+            "models": ["G90"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Genesis",
+            "models": ["GV60"],
+            "startYear": 2023,
+            "endYear": 2025
+        },
+        {
+            "make": "Genesis",
+            "models": ["GV70"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Genesis",
+            "models": ["GV80"],
+            "startYear": 2021,
+            "endYear": 2025
+        },
+        {
+            "make": "GMC",
+            "models": ["HUMMER EV Pickup"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "GMC",
+            "models": ["HUMMER EV SUV"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Honda",
+            "models": ["Civic Type R"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Hyundai",
+            "models": ["IONIQ 5"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "INFINITI",
+            "models": ["Q50"],
+            "startYear": 2014,
+            "endYear": 2025
+        },
+        {
+            "make": "INFINITI",
+            "models": ["Q60"],
+            "startYear": 2014,
+            "endYear": 2022
+        },
+        {
+            "make": "Jaguar",
+            "models": ["E-PACE"],
+            "startYear": 2018,
+            "endYear": 2025
+        },
+        {
+            "make": "Jaguar",
+            "models": ["F-PACE"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Jaguar",
+            "models": ["F-TYPE"],
+            "startYear": 2014,
+            "endYear": 2025
+        },
+        {
+            "make": "Jaguar",
+            "models": ["I-PACE"],
+            "startYear": 2019,
+            "endYear": 2024
+        },
+        {
+            "make": "Jaguar",
+            "models": ["XE"],
+            "startYear": 2017,
+            "endYear": 2020
+        },
+        {
+            "make": "Jaguar",
+            "models": ["XF"],
+            "startYear": 2012,
+            "endYear": 2024
+        },
+        {
+            "make": "Jaguar",
+            "models": ["XJ"],
+            "startYear": 2012,
+            "endYear": 2019
+        },
+        {
+            "make": "Jaguar",
+            "models": ["XK"],
+            "startYear": 2010,
+            "endYear": 2015
+        },
+        {
+            "make": "Kia",
+            "models": ["EV6"],
+            "startYear": 2024,
+            "endYear": 2025
+        },
+        {
+            "make": "Kia",
+            "models": ["Stinger"],
+            "startYear": 2018,
+            "endYear": 2023
+        },
+        {
+            "make": "Lamborghini",
+            "models": ["Aventador"],
+            "startYear": 2012,
+            "endYear": 2022
+        },
+        {
+            "make": "Lamborghini",
+            "models": ["Gallardo"],
+            "startYear": 2012,
+            "endYear": 2014
+        },
+        {
+            "make": "Lamborghini",
+            "models": ["Huracan"],
+            "startYear": 2015,
+            "endYear": 2024
+        },
+        {
+            "make": "Lamborghini",
+            "models": ["Murcielago"],
+            "startYear": 2004,
+            "endYear": 2010
+        },
+        {
+            "make": "Lamborghini",
+            "models": ["Murcielago LP640"],
+            "startYear": 2004,
+            "endYear": 2010
+        },
+        {
+            "make": "Lamborghini",
+            "models": ["Urus"],
+            "startYear": 2019,
+            "endYear": 2025
+        },
+        {
+            "make": "Land Rover",
+            "models": ["Defender 110"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "Land Rover",
+            "models": ["Defender 90"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "Land Rover",
+            "models": ["Discovery"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Land Rover",
+            "models": ["Discovery Sport"],
+            "startYear": 2015,
+            "endYear": 2025
+        },
+        {
+            "make": "Land Rover",
+            "models": ["Range Rover"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Land Rover",
+            "models": ["Range Rover Evoque"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Land Rover",
+            "models": ["Range Rover Sport"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Land Rover",
+            "models": ["Range Rover Velar"],
+            "startYear": 2018,
+            "endYear": 2025
+        },
+        {
+            "make": "Lexus",
+            "models": ["GS F"],
+            "startYear": 2016,
+            "endYear": 2020
+        },
+        {
+            "make": "Lexus",
+            "models": ["IS F"],
+            "startYear": 2010,
+            "endYear": 2014
+        },
+        {
+            "make": "Lexus",
+            "models": ["LC 500"],
+            "startYear": 2018,
+            "endYear": 2025
+        },
+        {
+            "make": "Lexus",
+            "models": ["LC 500h"],
+            "startYear": 2018,
+            "endYear": 2025
+        },
+        {
+            "make": "Lexus",
+            "models": ["LFA"],
+            "startYear": 2012,
+            "endYear": 2012
+        },
+        {
+            "make": "Lexus",
+            "models": ["RC 200t"],
+            "startYear": 2015,
+            "endYear": 2025
+        },
+        {
+            "make": "Lexus",
+            "models": ["RC 300"],
+            "startYear": 2015,
+            "endYear": 2025
+        },
+        {
+            "make": "Lexus",
+            "models": ["RC 350"],
+            "startYear": 2015,
+            "endYear": 2025
+        },
+        {
+            "make": "Lexus",
+            "models": ["RC F"],
+            "startYear": 2015,
+            "endYear": 2025
+        },
+        {
+            "make": "Lincoln",
+            "models": ["Continental"],
+            "startYear": 2017,
+            "endYear": 2020
+        },
+        {
+            "make": "Lincoln",
+            "models": ["Navigator"],
+            "startYear": 2018,
+            "endYear": 2025
+        },
+        {
+            "make": "Lincoln",
+            "models": ["Navigator L"],
+            "startYear": 2018,
+            "endYear": 2025
+        },
+        {
+            "make": "Lotus",
+            "models": ["Elise"],
+            "startYear": 2005,
+            "endYear": 2011
+        },
+        {
+            "make": "Lotus",
+            "models": ["Emira"],
+            "startYear": 2023,
+            "endYear": 2025
+        },
+        {
+            "make": "Lotus",
+            "models": ["Evora"],
+            "startYear": 2010,
+            "endYear": 2021
+        },
+        {
+            "make": "Lotus",
+            "models": ["Evora 400"],
+            "startYear": 2010,
+            "endYear": 2021
+        },
+        {
+            "make": "Lotus",
+            "models": ["Evora GT"],
+            "startYear": 2010,
+            "endYear": 2021
+        },
+        {
+            "make": "Lotus",
+            "models": ["Exige"],
+            "startYear": 2006,
+            "endYear": 2011
+        },
+        {
+            "make": "Lotus",
+            "models": ["Exige S"],
+            "startYear": 2006,
+            "endYear": 2011
+        },
+        {
+            "make": "Lucid",
+            "models": ["Air"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Maserati",
+            "models": ["Ghibli"],
+            "startYear": 2014,
+            "endYear": 2025
+        },
+        {
+            "make": "Maserati",
+            "models": ["GranCabrio"],
+            "startYear": 2024,
+            "endYear": 2025
+        },
+        {
+            "make": "Maserati",
+            "models": ["GranTurismo"],
+            "startYear": 2010,
+            "endYear": 2025
+        },
+        {
+            "make": "Maserati",
+            "models": ["Grecale"],
+            "startYear": 2023,
+            "endYear": 2025
+        },
+        {
+            "make": "Maserati",
+            "models": ["Levante"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Maserati",
+            "models": ["MC20"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Maserati",
+            "models": ["Quattroporte"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "McLaren",
+            "models": ["570GT"],
+            "startYear": 2017,
+            "endYear": 2019
+        },
+        {
+            "make": "McLaren",
+            "models": ["570S"],
+            "startYear": 2016,
+            "endYear": 2020
+        },
+        {
+            "make": "McLaren",
+            "models": ["600LT"],
+            "startYear": 2019,
+            "endYear": 2020
+        },
+        {
+            "make": "McLaren",
+            "models": ["620R"],
+            "startYear": 2020,
+            "endYear": 2020
+        },
+        {
+            "make": "McLaren",
+            "models": ["650S"],
+            "startYear": 2015,
+            "endYear": 2016
+        },
+        {
+            "make": "McLaren",
+            "models": ["675LT"],
+            "startYear": 2016,
+            "endYear": 2016
+        },
+        {
+            "make": "McLaren",
+            "models": ["720S"],
+            "startYear": 2018,
+            "endYear": 2023
+        },
+        {
+            "make": "McLaren",
+            "models": ["750S"],
+            "startYear": 2024,
+            "endYear": 2025
+        },
+        {
+            "make": "McLaren",
+            "models": ["765LT"],
+            "startYear": 2021,
+            "endYear": 2022
+        },
+        {
+            "make": "McLaren",
+            "models": ["Artura"],
+            "startYear": 2023,
+            "endYear": 2025
+        },
+        {
+            "make": "McLaren",
+            "models": ["GT"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "McLaren",
+            "models": ["GTS"],
+            "startYear": 2024,
+            "endYear": 2025
+        },
+        {
+            "make": "McLaren",
+            "models": ["MP4-12C"],
+            "startYear": 2011,
+            "endYear": 2014
+        },
+        {
+            "make": "McLaren",
+            "models": ["P1"],
+            "startYear": 2014,
+            "endYear": 2015
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["A 35 AMG"],
+            "startYear": 2020,
+            "endYear": 2021
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["AMG GT"],
+            "startYear": 2016,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["C 43 AMG"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["C 63 AMG"],
+            "startYear": 2011,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["CL 550"],
+            "startYear": 2010,
+            "endYear": 2014
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["CL 600"],
+            "startYear": 2010,
+            "endYear": 2014
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["CL 63 AMG"],
+            "startYear": 2010,
+            "endYear": 2014
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["CL 65 AMG"],
+            "startYear": 2010,
+            "endYear": 2014
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["CLA 35 AMG"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["CLA 45 AMG"],
+            "startYear": 2014,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["CLE 53 AMG"],
+            "startYear": 2024,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["CLS 53 AMG"],
+            "startYear": 2019,
+            "endYear": 2021
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["CLS 550"],
+            "startYear": 2010,
+            "endYear": 2018
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["CLS 63 AMG"],
+            "startYear": 2010,
+            "endYear": 2018
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["E 43 AMG"],
+            "startYear": 2017,
+            "endYear": 2018
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["E 53 AMG"],
+            "startYear": 2019,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["E 550"],
+            "startYear": 2011,
+            "endYear": 2017
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["E 63 AMG"],
+            "startYear": 2011,
+            "endYear": 2023
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["EQS 580"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["EQS AMG"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["G 550"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["G 580"],
+            "startYear": 2024,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["G 63 AMG"],
+            "startYear": 2013,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["G 65 AMG"],
+            "startYear": 2013,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["GL 63 AMG"],
+            "startYear": 2013,
+            "endYear": 2016
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["GLA 35 AMG"],
+            "startYear": 2015,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["GLA 45 AMG"],
+            "startYear": 2015,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["GLC 43 AMG"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["GLC 63 AMG"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["GLE 43 AMG"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["GLE 450"],
+            "startYear": 2016,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["GLE 53 AMG"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["GLE 580"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["GLE 63 AMG"],
+            "startYear": 2016,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["GLS 63 AMG"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["Maybach EQS 680"],
+            "startYear": 2024,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["Maybach GLS 600"],
+            "startYear": 2021,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["Maybach S 550"],
+            "startYear": 2017,
+            "endYear": 2018
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["Maybach S 560"],
+            "startYear": 2017,
+            "endYear": 2018
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["Maybach S 580"],
+            "startYear": 2021,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["Maybach S 600"],
+            "startYear": 2016,
+            "endYear": 2017
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["Maybach S 650"],
+            "startYear": 2018,
+            "endYear": 2020
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["Maybach S 680"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["S 550"],
+            "startYear": 2012,
+            "endYear": 2017
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["S 580"],
+            "startYear": 2021,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["S 600"],
+            "startYear": 2010,
+            "endYear": 2017
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["S 63 AMG"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["S 65 AMG"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["SL 400"],
+            "startYear": 2011,
+            "endYear": 2020
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["SL 43 AMG"],
+            "startYear": 2023,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["SL 450"],
+            "startYear": 2017,
+            "endYear": 2020
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["SL 55 AMG"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["SL 550"],
+            "startYear": 2011,
+            "endYear": 2020
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["SL 63 AMG"],
+            "startYear": 2010,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["SL 65 AMG"],
+            "startYear": 2010,
+            "endYear": 2025
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["SLC 43 AMG"],
+            "startYear": 2017,
+            "endYear": 2020
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["SLR"],
+            "startYear": 2005,
+            "endYear": 2009
+        },
+        {
+            "make": "Mercedes-Benz",
+            "models": ["SLS AMG"],
+            "startYear": 2011,
+            "endYear": 2015
+        },
+        {
+            "make": "Nissan",
+            "models": ["370Z"],
+            "startYear": 2011,
+            "endYear": 2020
+        },
+        {
+            "make": "Nissan",
+            "models": ["GT-R"],
+            "startYear": 2009,
+            "endYear": 2025
+        },
+        {
+            "make": "Nissan",
+            "models": ["Z"],
+            "startYear": 2023,
+            "endYear": 2025
+        },
+        {
+            "make": "Porsche",
+            "models": ["911"],
+            "startYear": 2009,
+            "endYear": 2025
+        },
+        {
+            "make": "Porsche",
+            "models": ["718 Boxster"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Porsche",
+            "models": ["718 Cayman"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Porsche",
+            "models": ["718 Spyder"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "Porsche",
+            "models": ["918 Spyder"],
+            "startYear": 2015,
+            "endYear": 2015
+        },
+        {
+            "make": "Porsche",
+            "models": ["Boxster"],
+            "startYear": 2009,
+            "endYear": 2016
+        },
+        {
+            "make": "Porsche",
+            "models": ["Cayenne"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Porsche",
+            "models": ["Cayenne Coupe"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "Porsche",
+            "models": ["Cayman"],
+            "startYear": 2009,
+            "endYear": 2016
+        },
+        {
+            "make": "Porsche",
+            "models": ["Macan"],
+            "startYear": 2015,
+            "endYear": 2025
+        },
+        {
+            "make": "Porsche",
+            "models": ["Panamera"],
+            "startYear": 2010,
+            "endYear": 2025
+        },
+        {
+            "make": "Porsche",
+            "models": ["Taycan"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "Porsche",
+            "models": ["Taycan Cross Turismo"],
+            "startYear": 2021,
+            "endYear": 2025
+        },
+        {
+            "make": "Porsche",
+            "models": ["Taycan Sport Turismo"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Rivian",
+            "models": ["R1S"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Rivian",
+            "models": ["R1T"],
+            "startYear": 2022,
+            "endYear": 2025
+        },
+        {
+            "make": "Rolls-Royce",
+            "models": ["Cullinan"],
+            "startYear": 2019,
+            "endYear": 2025
+        },
+        {
+            "make": "Rolls-Royce",
+            "models": ["Dawn"],
+            "startYear": 2016,
+            "endYear": 2022
+        },
+        {
+            "make": "Rolls-Royce",
+            "models": ["Ghost"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Rolls-Royce",
+            "models": ["Phantom"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Rolls-Royce",
+            "models": ["Spectre"],
+            "startYear": 2024,
+            "endYear": 2025
+        },
+        {
+            "make": "Rolls-Royce",
+            "models": ["Wraith"],
+            "startYear": 2014,
+            "endYear": 2021
+        },
+        {
+            "make": "SRT",
+            "models": ["Viper"],
+            "startYear": 2013,
+            "endYear": 2014
+        },
+        {
+            "make": "Tesla",
+            "models": ["Cybertruck"],
+            "startYear": 2024,
+            "endYear": 2025
+        },
+        {
+            "make": "Tesla",
+            "models": ["Model 3"],
+            "startYear": 2017,
+            "endYear": 2025
+        },
+        {
+            "make": "Tesla",
+            "models": ["Model S"],
+            "startYear": 2012,
+            "endYear": 2025
+        },
+        {
+            "make": "Tesla",
+            "models": ["Model X"],
+            "startYear": 2016,
+            "endYear": 2025
+        },
+        {
+            "make": "Tesla",
+            "models": ["Model Y"],
+            "startYear": 2020,
+            "endYear": 2025
+        },
+        {
+            "make": "Toyota",
+            "models": ["Supra"],
+            "startYear": 2019,
+            "endYear": 2025
+        }
+    ]
+}
